@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Algoritmos Intermedio/Avanzado</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Agrega la librería de iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/768px-JavaScript-logo.png" type="image/png">
+
+</head>
+
+<body>
+
+    <div id="cont-global">
+
+        <section id="cont1">
+            <div class="images">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/768px-JavaScript-logo.png" alt="JavaScript logo">
+                <!-- <img src="img/node-js-logo.png" alt="Node.js logo"> -->
+            </div>
+            <h1>Algoritmos con JavaScript Vanilla <br> Nivel Intermedio/Avanzado</h1>
+        
+            <h2>Manuel Julian Calderon Tinjaca</h2>
+            <p>Análisis y Desarrollo de Software</p>
+            <p>Número de ficha 3065273</p>
+            <hr>
+        
+            
+        </section>
+
+        <section id="cont2">
+            <h1>1. Sistema de Calificaciones Detallado</h1>
+        
+            <h2>Estructura condicional o bucle utilizado tambien si es objetos o arreglos</h2>
+            <p>Un colegio necesita un sistema para evaluar el rendimiento de los estudiantes en una materia
+específica. El sistema debe permitir ingresar 10 notas numéricas (entre 0 y 5). Luego, calculará el promedio
+de estas notas y determinará si el estudiante aprobó o no (se considera aprobado con un promedio de 3.0 o
+superior). Finalmente, mostrará la calificación literal correspondiente al promedio</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Calificaciones del estudiante</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>se crean 10 variables para las 10 notas, posteriormente se usa un condicional (if) para establecer los mensajes segun el promedio</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema mostrará el promedio numérico de las 10 notas, un mensaje indicando si el estudiante aprobó o reprobó, y la calificación literal correspondiente.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+                <code>
+function promedio(){
+
+
+    // // Se piden 10 notas al usuario usando prompt, y se convierten a enteros con parseInt
+    let n1=parseInt(prompt("ingrese la nota 1"))
+    let n2=parseInt(prompt("ingrese la nota 2"))
+    let n3=parseInt(prompt("ingrese la nota 3"))
+    let n4=parseInt(prompt("ingrese la nota 4"))
+    let n5=parseInt(prompt("ingrese la nota 5"))
+    let n6=parseInt(prompt("ingrese la nota 6"))
+    let n7=parseInt(prompt("ingrese la nota 7"))
+    let n8=parseInt(prompt("ingrese la nota 8"))
+    let n9=parseInt(prompt("ingrese la nota 9"))
+    let n10=parseInt(prompt("ingrese la nota 10"))
+
+
+    // // Se calcula el promedio sumando todas las notas y dividiendo entre 10
+    let promedio = (n1+n2+n3+n4+n5+n6+n7+n8+n9+n10)/10
+
+
+    //  // Se evalúa el promedio con condiciones para mostrar un mensaje correspondiente
+    if (promedio<2.9){
+        alert(promedio + "reprobado")
+    }
+    
+    else if (promedio<4.0){
+        alert(promedio + "aceptable")
+    }
+    
+
+    else if(promedio<4.5){
+    alert(promedio + "sobresaliente")
+    }
+
+    else {
+        alert(promedio + "excelente")
+    }
+} 
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="promedio">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont3">
+            
+            <h1>2. Clasificación de Etapas de la Vida con Contexto Educativo</h1>
+        
+            <h2>Estructura condicional if</h2>
+            <p>En un contexto educativo, es importante identificar en qué etapa de la vida se encuentran los
+estudiantes para adaptar las estrategias pedagógicas. Un sistema debe clasificar a un estudiante según su
+edad al momento de la inscripción en un programa específico:
+● 0 a 12 años: Niño(a) - Enfocado en aprendizaje lúdico y exploración.
+● 13 a 17 años: Adolescente - Etapa de desarrollo del pensamiento crítico y la identidad.
+● 18 a 25 años: Joven Adulto - Transición a la educación superior o al mundo laboral.
+● 26 a 59 años: Adulto - Posiblemente cursando estudios de posgrado o formación continua.
+● 60 años o más: Adulto Mayor - Participación en programas de aprendizaje permanente o por interés
+personal.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>edad</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>se crea una variable edad con valor 0 donde posteriormente se pide que ingrese la edad, despues se usa un condicional if para asignar los respectivos mensajes de salida</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Muestra una alerta donde se muestra el nombre de la etapa y una descripción corta concorde a su edad</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function etapa(){
+    //  // Se declara una variable llamada edad e inicialmente se le asigna el valor 0
+    let edad = 0
+
+    // // Se pide al usuario que ingrese su edad mediante un cuadro de diálogo
+    edad = prompt("ingrese la edad")
+
+    // // Primer condicional: si la edad es menor o igual a 12, es un niño(a)
+    if(edad <=12){
+        alert("Niño(a) - Enfocado en aprendizaje lúdico y exploración.")
+    }
+
+    //  // Segundo condicional: si la edad es menor que 17 (y mayor que 12), es un adolescente
+    else if(edad<17){
+        alert("Adolescente - Etapa de desarrollo del pensamiento crítico y la identidad.")
+    }
+
+    // // Tercer condicional: si la edad es menor que 25 (y mayor o igual a 17), es un joven adulto
+    else if (edad<25){
+        alert("Joven Adulto - Transición a la educación superior o al mundo laboral.")
+    }
+
+    // // Cuarto condicional: si la edad es menor que 59 (y mayor o igual a 25), es un adulto
+    else if(edad<59){
+        alert("Adulto - Posiblemente cursando estudios de posgrado o formación continua.")
+    }
+
+    // // Si ninguna de las condiciones anteriores se cumple, entonces es un adulto mayor
+    else{
+        alert("Adulto Mayor - Participación en programas de aprendizaje permanente o por interés personal.")
+    }
+
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="edad">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont4">
+        <h1>3. Conversor Flexible de Tiempo (Días y Meses)</h1>
+        
+            <h2>Estructura condicional con switch case</h2>
+            <p>Un sistema permite al usuario elegir si desea convertir un número a un día de la semana o a un
+mes del año. Primero, el sistema preguntará al usuario si desea trabajar con "días" o "meses". Luego,
+solicitará un número.
+● Si el usuario eligió "días" e ingresa un número entre 1 y 7, el sistema mostrará el nombre del día
+correspondiente (1: Lunes, 2: Martes, ..., 7: Domingo) utilizando una estructura switch case. Si
+el número está fuera de este rango, mostrará un mensaje de error.
+● Si el usuario eligió "meses" e ingresa un número entre 1 y 12, el sistema mostrará el nombre del
+mes correspondiente (1: Enero, 2: Febrero, ..., 12: Diciembre) utilizando una estructura switch
+case. Si el número está fuera de este rango, mostrará un mensaje de error.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Mensaje introductorio</li></p>
+                <p><li>El usuario ingresa la palabra "meses" o "dias"</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El código solicita al usuario si desea trabajar con días o meses, y según su elección, usa condicionales if y estructuras switch para mostrar el nombre correspondiente al número ingresado.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Dependiendo de la elección del usuario y el número ingresado, el sistema mostrará el día de la semana o el mes correspondiente, o un mensaje de error si la entrada no es válida.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+            function tiempo(){
+    // // Se declara una variable vacía para almacenar si el usuario quiere trabajar con días o meses
+    let tiempo = ""
+
+    // // Variables que almacenarán el número de días o meses que ingrese el usuario
+    let dias = 0
+    let meses = 0
+
+    // // Se pide al usuario que indique si quiere trabajar con "dias" o "meses"
+    tiempo = prompt("desea trabajar con dias o meses")
+
+    // // Si el usuario escribe "dias"
+    if (tiempo === "dias"){
+        // Se le pide al usuario que ingrese un número de día (1 al 7)
+        dias = prompt("ingrese el numero de dias")
+
+    // Estructura switch que evalúa el número ingresado como string
+    switch(dias){
+            case "1":
+            alert("lunes");
+            break;
+            
+            case "2":
+            alert("martes")
+            break;
+
+            case "3":
+            alert("miercoles")
+            break;
+            case "4":
+            alert("jueves")
+            break;
+
+            case "5":
+            alert("viernes")
+            break;
+
+            case "6":
+            alert("sabado")
+            break;
+
+            case "7":
+            alert("domingo")
+            break;
+
+            // Si el número no está entre 1 y 7
+            default:
+                alert("numero no valido")
+    }
+    }
+
+    // Si el usuario escribe "meses"
+    else if (tiempo==="meses"){
+
+        // Se le pide al usuario que ingrese un número de mes (1 al 12)
+        meses = prompt("ingrese el numero de meses")
+
+        // Estructura switch que evalúa el número de mes
+        switch(meses){
+            case "1":
+            alert("enero");
+            break;
+
+            case "2":
+            alert("febrero");
+            break;
+            
+            case "3":
+            alert("marzo")
+            break;
+
+            case "4":
+            alert("abril")
+            break;
+            case "5":
+            alert("mayo")
+            break;
+
+            case "6":
+            alert("junio")
+            break;
+
+            case "7":
+            alert("julio")
+            break;
+
+            case "8":
+            alert("agosto")
+            break;
+
+            case "9":
+            alert("septiembre")
+            break;
+
+            case "10":
+            alert("octubre")
+            break;
+
+            case "11":
+            alert("noviembre")
+            break;
+
+            case "12":
+            alert("diciembre")
+            break;
+            
+            // Si el número no está entre 1 y 12
+            default:
+            alert("numero no valido")
+        }
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="tiempo">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont5">
+        <h1>4. Menú Interactivo de Operaciones Matemáticas</h1>
+        
+            <h2>Estructura condicional con switch case</h2>
+            <p>Un programa ofrece un menú interactivo para realizar operaciones matemáticas básicas. El
+usuario verá las siguientes opciones:
+1. Sumar dos números
+2. Restar dos números
+3. Multiplicar dos números
+4. Dividir dos números
+El usuario debe ingresar el número de la opción deseada. Utilizando una estructura switch case, el
+sistema ejecutará la operación seleccionada. Para las opciones 1 a 4, el sistema solicitará los dos números
+necesarios para realizar el cálculo y mostrará el resultado.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Elejir tipo de operacion matematica (del 1 al 4)</li></p>
+                <p><li>ingresar los numeros con los cuales se quiere hacer la operacion</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código solicita al usuario una operación matemática básica (suma, resta, multiplicación o división) y dos números. Utiliza condicionales con switch para ejecutar la operación seleccionada y mostrar el resultado.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema mostrará el menú de opciones. Después de que el usuario elija una opción e ingrese los números (si es necesario), mostrará el resultado de la operación seleccionada.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+            function operaciones(){
+    alert("ESTE ALGORTIMO CALCULA LAS OPERACIONES BASICAS A PARTIR DE 2 NUMERO DADOS POR EL USUARIO")
+
+    // Declaración de variables
+    let operaciones = ""
+    let suma = 0
+    let resta = 0
+    let multipliacion = 0
+    let division = 0
+    let n1 = 0
+    let n2 = 0
+
+    // Mostrar mensaje con las opciones de operaciones disponibles
+    alert("1. Sumar dos números \n 2. Restar dos números \n 3. Multiplicar dos números \n 4. Dividir dos números")
+
+    // Solicitar al usuario que elija una operación
+    operaciones = prompt("Elija la operacion que quiere hacer")
+
+    // Solicitar al usuario los dos números que se van a usar en la operación
+    n1 = parseFloat(prompt("ingrese el primer valor"))
+    n2 = parseFloat(prompt("ingrese el segundo valor"))
+
+    // Estructura switch para ejecutar la operación según la opción elegida
+    switch(operaciones){
+        case "1":
+            suma = n1 + n2
+            alert(suma)
+            break;
+
+        case "2":
+            resta = n1 - n2
+            alert(resta)
+            break;
+
+        case "3":
+            multipliacion = n1 * n2
+            alert(multipliacion)
+            break;
+
+        case "4":
+            division = n1 / n2
+            alert(division)
+            break;
+
+        default:
+        alert("numero no valido")
+        }   
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="operaciones">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+        
+        <section id="cont6">
+        <h1>5. Cálculo de Tarifa de Servicio Público con Contexto Residencial</h1>
+        
+            <h2>Estructura condicional o bucle utilizado tambien si es objetos o arreglos</h2>
+            <p>Una empresa de servicios públicos en un municipio colombiano aplica diferentes tarifas de acuerdo con el estrato socioeconómico de las viviendas de los usuarios, buscando así una distribución más equitativa de los costos:
+● Estrato 1 (viviendas de bajos recursos): $10.000
+● Estrato 2 (viviendas de recursos medios bajos): $15.000
+● Estrato 3 (viviendas de recursos medios): $20.000
+● Estrato 4 (viviendas de recursos medios altos), 5 y 6 (viviendas de altos recursos): $25.000</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>estrato esperado del 1 al 5</li></p>
+                <p><li>El usuario digita manualmente el numero cuando el sistema lo solicita</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código solicita al usuario su estrato socioeconómico (del 1 al 6) y, usando una estructura switch, muestra la tarifa correspondiente. Si el estrato ingresado no está en ese rango, se indica que es inválido.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema solicitará el estrato del usuario y mostrará la tarifa correspondiente. Si el estrato no es válido, mostrará un mensaje indicándolo./p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+            function estratos(){
+    alert("ESTE ALGORITMO CALCULA LA TARIFA A PAGAR SEGUN EL ESTRATO DE UNA PERSONA")
+    let estratos = 0    // Se declara una variable para guardar el estrato ingresado por el usuario
+
+    // Se solicita al usuario que ingrese su estrato y se convierte a número entero
+    estratos = parseInt(prompt("ingrese su estrato"))
+
+    // Se utiliza un switch para mostrar la tarifa correspondiente al estrato ingresado
+    switch(estratos){
+        case 1:
+        alert("su tarifa es de $10.000")
+        break;
+
+        case 2:
+        alert("su tarifa es de $15.000")
+        break;
+
+        case 3:
+        alert("su tarifa es de $20.000")
+        break;
+
+        case 4:
+        alert("su tarifa es de $25.000")
+        break;
+
+        case 5:
+        alert("su tarifa es de $25.000")
+        break;
+
+        case 6:
+        alert("su tarifa es de $25.000")
+        break;
+
+        // Si el número ingresado no es del 1 al 6, se muestra este mensaje
+        default:
+        alert("estrato no valido")
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="estratos">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont7">
+        <h1>6. Clasificación del Índice de Masa Corporal (IMC) y Recomendaciones de Salud</h1>
+        
+            <h2>Estructura condicional con if, else if y else</h2>
+            <p>Un sistema de salud permite a los usuarios conocer su Índice de Masa Corporal (IMC) y la
+categoría en la que se encuentran, ofreciendo además recomendaciones generales:
+1. El usuario ingresa su peso en kilogramos (kg).
+2. El usuario ingresa su estatura en metros (m).
+3. El sistema calcula el IMC utilizando la fórmula: IMC=peso/estatura**2
+4. El sistema clasifica al usuario según los siguientes rangos:
+○ IMC < 18.5: Bajo peso - Se recomienda consultar a un nutricionista.
+○ 18.5 ≤ IMC < 25: Normal - ¡Mantén un estilo de vida saludable!
+○ 25 ≤ IMC < 30: Sobrepeso - Considera realizar más actividad física y mejorar tu dieta.
+○ IMC ≥ 30: Obesidad - Es importante buscar asesoramiento médico para un plan de salud
+integral.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>peso</li></p>
+                <p><li>estatura</li></p>    
+
+                <h3>Proceso:</h3>
+                <p>Este código calcula el Índice de Masa Corporal (IMC) de una persona usando su peso y estatura. A través de condicionales if-else, clasifica el IMC en bajo peso, normal, sobrepeso u obesidad y muestra un mensaje correspondiente.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema mostrará el valor del IMC calculado y la categoría correspondiente, junto con la recomendación de salud asociada.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function masa(){
+
+    alert("ESTE ALGORTIMO CALCULA DE IMC DE UNA PERSONA")
+    let imc = 0     // Variable para almacenar el resultado del Índice de Masa Corporal (IMC)
+    let kg = 0      // Variable para almacenar el peso en kilogramos
+    let estatura = 0    // Variable para almacenar la estatura en metros
+
+    // Se pide al usuario que ingrese su peso y se convierte a número decimal
+    kg = parseFloat(prompt("ingrese su peso en kilogramos"))
+
+    // Se pide al usuario que ingrese su estatura y se convierte a número decimal
+    estatura = parseFloat(prompt("ingrese su estatura en metros"))
+
+    // Se calcula el IMC usando la fórmula: IMC = peso / (estatura * estatura)
+    imc = kg/(estatura*estatura)
+
+    // Condición: si el IMC es menor a 18.5, se considera bajo peso
+    if (imc < 18.5){
+        alert(imc + "Bajo peso - Se recomienda consultar a un nutricionista.")
+    }
+
+    // Condición: si el IMC está entre 18.5 y 24.9, se considera un peso normal
+    else if (imc < 25){
+        alert(imc + "Normal - ¡Mantén un estilo de vida saludable!")
+    }
+
+    // Condición: si el IMC está entre 25 y 29.9, se considera sobrepeso
+    else if(imc < 30){
+        alert(imc + "Sobrepeso - Considera realizar más actividad física y mejorar tu dieta.")
+    }
+
+    // Condición: si el IMC es mayor o igual a 30, se considera obesidad
+    else{
+        alert(imc + "Obesidad - Es importante buscar asesoramiento médico para un plan de salud integral.")
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="masa">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont8">
+        <h1>7. Calculadora de Sueldo con Bonificaciones por Hijos en una Empresa</h1>
+        
+            <h2>Estructura condicional con if, else if y else</h2>
+            <p>Una empresa calcula el sueldo total de sus empleados considerando un sueldo base y una bonificación adicional basada en el número de hijos:
+● 0 hijos: Sin bono adicional.
+● 1 o 2 hijos: Bono del 5% sobre el sueldo base.
+● 3 o más hijos: Bono del 10% sobre el sueldo base.
+El sistema debe solicitar al empleado su sueldo base y el número de hijos que tiene. Luego, calculará el
+monto de la bonificación (si aplica) y el sueldo total a pagar.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Sueldo base</li></p>
+                <p><li>Numero de hijos</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código calcula el sueldo total de un empleado aplicando un bono según la cantidad de hijos. Utiliza condicionales if-else para asignar un bono del 5% si tiene hasta 2 hijos, 10% si tiene más de 2, y ningún bono si no tiene hijos.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema mostrará el sueldo base, el monto de la bonificación (si la hay) y el sueldo total del empleado.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function sueldo(){
+    let sueldo = 0  // Variable que almacenará el sueldo total con bono
+    let sueldob = 0 // Variable que almacena el sueldo base ingresado por el usuario
+    let hijos = 0   // Variable que almacena la cantidad de hijos ingresados por el usuario
+
+    // Se solicita al usuario el sueldo base y se convierte a número entero
+    sueldob = parseInt(prompt("ingrese su sueldo base"))
+
+    // Se solicita al usuario la cantidad de hijos y se convierte a número entero
+    hijos = parseInt(prompt("ingrese el numero de hijos que tiene"))
+
+    // Si el usuario no tiene hijos, no se aplica bono
+    if (hijos <= 0){
+        alert("Sin bono adicional.")
+        alert("su sueldo es de" + sueldo)
+    }
+
+    // Si el usuario tiene 1 o 2 hijos, recibe un bono del 5%
+    else if (hijos <= 2){
+        sueldo = sueldob * 0.05
+        sueldo = sueldob + sueldo
+        alert("Bono del 5% sobre el sueldo base.")
+        alert("su sueldo es de" + sueldo)
+    }
+
+    // Si el usuario tiene más de 2 hijos, recibe un bono del 10%
+    else {
+        sueldo = sueldob * 0.1
+        sueldo = sueldob + sueldo
+        alert("Bono del 10% sobre el sueldo base.")
+        alert("su sueldo es de" + sueldo)
+    }
+
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="sueldo">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont9">
+        <h1>8. Clasificación por Tipo de Sangre y Compatibilidad de Donación en un Banco de Sangre</h1>
+        
+            <h2>Estructura condicional o bucle utilizado tambien si es objetos o arreglos</h2>
+            <p>Un sistema de un banco de sangre necesita informar a los donantes y receptores sobre las posibles compatibilidades de donación según el tipo de sangre:
+● Tipo de sangre A: Puede donar a A y AB. Puede recibir de A y O.
+● Tipo de sangre B: Puede donar a B y AB. Puede recibir de B y O.
+● Tipo de sangre AB: Puede donar a AB. Puede recibir de A, B, AB y O (receptor universal).
+● Tipo de sangre O: Puede donar a A, B, AB y O (donante universal). Puede recibir de O.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Mensaje con los tipos de sangre que puede donar</li></p>
+                <p><li>Mensaje con los tipos de sangre que puede recibir</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Solicita al usuario su tipo de sangre (A, B, AB u O). Usa un switch para mostrar a qué grupos puede donar y de cuáles puede recibir. Muestra un mensaje específico según el grupo o un error si el dato es inválido.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema pedirá el tipo de sangre y mostrará los posibles tipos de sangre para donar y recibir.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function sangre(){
+    alert("ESTE ALGORITMO MUESTRA LAS POSIBLES DONACIONES DE SANGRE DE UNA PERSONA SEGUN SU GRUPO SANGUINEO")
+    // Variable para almacenar el tipo de sangre ingresado por el usuario
+    let sangre = ""
+
+    // Solicita al usuario que ingrese su tipo de sangre (A, B, AB u O)
+    sangre = prompt("ingrese su tipo de sangre")
+
+    // Evalúa el valor ingresado usando switch para determinar compatibilidad de donación y recepción
+    switch(sangre){
+        case "A":
+            // Si el tipo de sangre es A
+            alert("Puede donar a A y AB. Puede recibir de A y O.")
+            break;
+        
+        case "B":
+            // Si el tipo de sangre es B
+            alert("Puede donar a B y AB. Puede recibir de B y O.")
+            break;
+
+        case "AB":
+            // Si el tipo de sangre es AB (receptor universal)
+            alert("Puede donar a AB. Puede recibir de A, B, AB y O (receptor universal).")
+            break;
+
+        case "O":
+            // Si el tipo de sangre es O (donante universal)
+            alert("Puede donar a A, B, AB y O (donante universal). Puede recibir de O.")
+            break;
+
+        default:
+            // Si el usuario escribe un valor no reconocido
+            alert("Tipo de sangre no valido")
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="sangre">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont10">
+        <h1>9. Calculadora de Notas con Nivel de Desempeño Detallado en un Curso</h1>
+        
+            <h2>Estructura condicional if </h2>
+            <p>En un curso, se evalúa a los estudiantes a través de tres notas parciales. El sistema calculará el
+promedio de estas tres notas (cada una entre 0 y 5) y determinará el nivel de desempeño del estudiante según la siguiente escala:
+● Promedio < 3.0: Nivel Bajo - Requiere reforzar los conocimientos.
+● 3.0 ≤ Promedio < 3.9: Nivel Básico - Cumple con los aprendizajes fundamentales.
+● 4.0 ≤ Promedio ≤ 4.5: Nivel Alto - Demuestra un buen dominio de los contenidos.
+● Promedio > 4.5: Nivel Superior - Alcanza un desempeño sobresaliente.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Primera nota</li></p>
+                <p><li>Segunda nota</li></p>
+                <p><li>Tercera nota</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El código calcula el promedio de 3 notas y, usando condicionales if-else, muestra un mensaje según el rango en que se encuentre dicho promedio (Bajo, Básico, Alto o Superior).</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema solicitará las tres notas, calculará el promedio y mostrará el nivel de desempeño correspondiente junto con un mensaje descriptivo.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function notas(){
+    alert("ESTE ALGORTIMO IMPRIME EL PROMEDIO CON UN MENSAJE SEGUN DICHO PROMEDIO DE UN ESTUDIANTE")
+    let n1 = 0  // Variable para la primera nota
+    let n2 = 0  // Variable para la segunda nota
+    let n3 = 0  // Variable para la tercera nota
+    let promedio = 0    // Variable para almacenar el promedio
+
+    // Se piden las tres notas al usuario y se convierten a enteros
+    n1 = parseInt(prompt("ingrese la primer nota"))
+    n2 = parseInt(prompt("ingrese la segunda nota"))
+    n3 = parseInt(prompt("ingrese la tercer nota"))
+
+    // Se calcula el promedio de las tres notas
+    promedio = (n1+n2+n3)/3
+
+    // Se evalúa el promedio para clasificarlo en un nivel
+    if (promedio <3){
+        alert("su promedio es de" + promedio + "Nivel Bajo - Requiere reforzar los conocimientos.")
+    }
+
+    else if (promedio < 3.9){
+        alert("su promedio es de" + promedio + "Nivel Básico - Cumple con los aprendizajes fundamentales.")
+    }
+
+    else if(promedio < 4.5){
+        alert("su promedio es de" + promedio + "Nivel Alto - Demuestra un buen dominio de los contenidos.")
+    }
+
+    else{
+        alert("su promedio es de" + promedio + "Nivel Superior - Alcanza un desempeño sobresaliente.")
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="notas">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont11">
+        <h1>10. Descuento por Tipo de Cliente en una Tienda con Detalles de la Compra</h1>
+        
+            <h2>Estructura condicional o bucle utilizado tambien si es objetos o arreglos</h2>
+            <p>Descripción: Una tienda aplica diferentes descuentos a sus clientes según su tipo, buscando fidelizar a los clientes frecuentes y VIP. El sistema debe solicitar al usuario el tipo de cliente ("nuevo", "frecuente" o "vip")
+y el valor total de su compra.
+● Cliente nuevo: 5% de descuento.
+● Cliente frecuente: 10% de descuento.
+● Cliente VIP: 20% de descuento.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Tipo de cliente (Nuevo, frecuente o Vip)</li></p>
+                <p><li>Valor total de la compra</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código calcula el descuento de una compra según el tipo de cliente (nuevo, frecuente o vip) usando un switch para aplicar porcentajes distintos (5%, 10% o 20%). No tiene bucles, solo condicionales mediante switch-case. Si el tipo de cliente no es válido, muestra un mensaje predeterminado.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>El sistema solicitará el tipo de cliente y el valor de la compra. Luego, mostrará el tipo de cliente, el valor de la compra, el porcentaje de descuento aplicado, el monto del descuento y el valor total a pagar. Si el tipo de cliente no es reconocido, mostrará un mensaje de error.</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function descuento(){
+    alert("ESTE ALGORITMO IMPRIME EL DESCUENTO SEGUN EL TIPO DE CLIENTE")
+
+    let vct = 0 // Variable que almacenará el valor total con descuento
+    let vc = 0  // Variable que almacena el valor de la compra sin descuento
+    let tc = "" // Variable para el tipo de cliente
+
+    // Se solicita al usuario el tipo de cliente (nuevo, frecuente, vip)
+    tc = prompt("que tipo de cliente eres")
+
+    // Se solicita al usuario el valor de la compra
+    vc = parseInt(prompt("valor de la compra"))
+
+    // Se usa switch para aplicar el descuento según el tipo de cliente
+    switch (tc){
+        case "nuevo":
+        alert("5% de descuento.")
+        vct = 0.05 * vc // Se calcula el 5% de descuento
+        vct = vc - vct  // Se resta el descuento al valor original
+        alert("el valor total de su compra es" + vct)
+        break;
+
+        case "frecuente":
+        alert("10% de descuento.")
+        vct = 0.1 * vc  // Se calcula el 10% de descuento
+        vct = vc - vct  // Se resta el descuento al valor original
+        alert("el valor total de su compra es" + vct)
+        break;
+
+        case "vip":
+        alert("20% de descuento.")
+        vct = 0.2 * vc  // Se calcula el 20% de descuento
+        vct = vc - vct  // Se resta el descuento al valor original
+        alert("el valor total de su compra es" + vct)
+
+        default:
+            alert("Tipo de cliente no válido."); // Por si se escribe mal o no coincide
+    }
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="descuento">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont12">
+        <h1>11. Contador de Números Positivos y Negativos</h1>
+        
+            <h2>Estructura condicional o bucle utilizado tambien si es objetos o arreglos</h2>
+            <p>El sistema debe permitir ingresar una serie de números hasta que el usuario introduzca el número 0. Por cada número, debe contar cuántos positivos y cuántos negativos se han ingresado (excluyendo el cero).</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Números introducidos por el usuario (uno a uno)</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código cuenta números positivos y negativos ingresados por el usuario usando un bucle while que se ejecuta hasta que se ingresa 0. Dentro del ciclo, un if-else clasifica cada número y actualiza los contadores correspondientes. Al final, muestra el total de positivos y negativos.</p>
+                
+        
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Total de números positivos y negativos ingresados</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function contador(){
+    alert("ESTE ALGORITMO CUENTA LOS NUMERO POSITIVOS Y NEGATIVOS INGRESADOS POR EL USUARIO")
+    let positivo = 0    // Contador de números positivos
+    let negativo = 0    // Contador de números negativos
+    let numero = 0      // Variable para almacenar el número ingresado por el usuario
+
+    // Solicita el primer número
+    numero = parseInt(prompt("ingresa un numero(si deseas salir presiona 0"))
+
+    // Bucle que se repite mientras el número no sea 0
+    while(numero!=0){
+        if(numero>0){
+            positivo++  // Si el número es positivo, incrementa el contador de positivos
+        }
+        else if (numero<0){
+            negativo++  // Si el número es negativo, incrementa el contador de negativos
+        }
+    // Solicita un nuevo número para seguir el ciclo o salir si es 0
+    numero = parseInt(prompt("ingresa un numero(si deseas salir presiona 0"))
+    }
+    // Muestra el total de números positivos y negativos ingresados
+    alert("la cantidad de positivos contados son" + positivo + " \n y de negativos son" + negativo);
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="contador">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont13">
+        <h1>12. Validador de Contraseña con Intentos Limitados</h1>
+        
+            <h2>Estructura condicional y bucle </h2>
+            <p>El sistema permite al usuario ingresar su contraseña hasta 3 intentos. Si la contraseña correcta es "s3cret0", debe mostrar un mensaje de bienvenida. Si falla en los 3 intentos, debe bloquear el acceso.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Contraseña ingresada por el usuario</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Este código verifica una contraseña ("s3cret0") con un máximo de 3 intentos (incluyendo el primero). Usa un bucle while que se ejecuta mientras los intentos sean menores a 2. Si la contraseña es correcta, muestra "Bienvenido" y termina (return); si falla 2 veces, muestra "número de intentos excedido".</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>"Bienvenido" o "Cuenta bloqueada por intentos fallidos"</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function contraseña(){
+    alert("ESTE ALGORTIMO PERMITE AL USUARIO ESCRIBIR UNA CONTRASEÑA CON UN NUMERO LIMITADO DE INTENTOS")
+    let contraseña = "" // Variable para guardar la contraseña que ingresa el usuario
+    let intentos = 0    // Contador de intentos
+
+    // Primer intento: se solicita la contraseña
+    contraseña = prompt("ingrese la contraseña")
+
+    // Ciclo que se ejecuta mientras los intentos sean menores a 2
+    while (intentos<2)
+        if (contraseña==="s3cret0"){
+            alert("Bienvenido") // Si la contraseña es correcta, da la bienvenida
+            return; // Termina la función si la contraseña fue correcta
+        }
+        else{
+            intentos++  // Aumenta el contador de intentos si fue incorrecta
+            contraseña = prompt("ingrese la contraseña nuevamente")
+        }
+     // Si se llega aquí, es porque ya se hicieron 2 intentos y fallaron
+    alert("numero de intentos excedido")
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="contraseña">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont14">
+        <h1> 13. Acumulador de Compras hasta Monto Límite</h1>
+        
+            <h2>Estructura condicional if y while</h2>
+            <p>Un cliente puede ingresar el valor de productos que va comprando. El sistema acumula los valores hasta llegar o superar los $100.000, momento en el cual termina y muestra el total y la cantidad de productos comprados.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Valor de cada producto (uno a uno)</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Acumula precios de productos hasta superar $100,000, usando un while que valida cada entrada con if-else. Cuenta productos válidos (mayores a $0) y muestra error si el valor es incorrecto. Al terminar, imprime el total acumulado y la cantidad de productos ingresados.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Monto total acumulado y cantidad de productos ingresados</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+                function acumulador() {
+    alert("ESTE ALGORITMO ACUMULA LA CANTIDAD DE PRODUCTOS INGRESADOS CON SU PRECIO")
+    let total = 0;  // Variable que acumula la suma total de los valores ingresados
+    let contador = 0;   // Contador para saber cuántos productos se han ingresado
+    let valor = 0;  // Variable para guardar temporalmente el valor de cada producto
+
+    // Mientras el total acumulado sea menor a 100000, se sigue pidiendo valores
+    while (total < 100000) {
+        // Se solicita al usuario ingresar el valor de un producto
+        valor = parseFloat(prompt("Ingrese el valor del producto:"));
+        // Si el valor ingresado es mayor que 0, se acumula
+        if (valor > 0) {
+            total += valor; // Se suma el valor al total
+            contador++;     // Se incrementa el contador de productos
+        } else {
+            // Si el valor no es válido, se muestra un mensaje de advertencia
+            alert("Ingrese un valor válido mayor que 0.");
+        }
+    }
+    // Una vez que el total llega a 100000 o más, se muestra un resumen
+    alert("Monto total acumulado: $" + total + "\nCantidad de productos ingresados: " + contador);
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="acumulador">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont15">
+        <h1> 14. Ingreso de Estudiantes hasta Cupo Máximo</h1>
+        
+            <h2>Estructura condicional if y while</h2>
+            <p>Un sistema educativo debe registrar estudiantes hasta completar un cupo máximo de 30 personas o hasta que el usuario decida detener el ingreso con una palabra clave ("fin").</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Nombre de cada estudiante</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Recoge nombres de hasta 30 estudiantes usando un while, permitiendo salir antes con la palabra "fin". Valida cada entrada: ignora campos vacíos y convierte "FIN" o "Fin" a minúsculas para comparar. Al terminar, muestra cuántos se registraron y un listado con los nombres, uno por línea.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Número de estudiantes registrados y listado</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+            function estudiantes() {
+    alert("ESTE ALGORITMO PERMITE INGRESAR HASTA 30 ESTUDIAMTES, LUEGO MUESTRA LA LISTA DE LOS ESTUDIANTES INGRESADOS")
+    let estudiantes = [];   // Se declara un arreglo vacío para guardar los nombres de los estudiantes
+    let nombre = "";        // Variable temporal para guardar el nombre ingresado por el usuario
+    let contador = 0;       // Contador para llevar el número de estudiantes registrados
+
+    // Bucle que se ejecuta hasta que se registren 30 estudiantes o se escriba "fin"
+    while (contador < 30) {
+        nombre = prompt("Ingrese el nombre del estudiante (o escriba 'fin' para terminar):");
+
+        // Si el usuario escribe "fin" (en cualquier combinación de mayúsculas/minúsculas), se sale del bucle
+        if (nombre.toLowerCase() === "fin") {
+            break;
+        }
+
+        // Si el nombre no está vacío, se agrega al arreglo
+        if (nombre !== "") {
+            estudiantes.push(nombre);   // Agrega el nombre al arreglo
+            contador++;     // Incrementa el contador
+        } else {
+            // Si el nombre está vacío, muestra una advertencia
+            alert("Nombre no válido, intente nuevamente.");
+        }
+    }
+    // Al finalizar, muestra cuántos estudiantes se registraron y sus nombres en una lista
+    alert("Número de estudiantes registrados: " + estudiantes.length + "\nListado:\n" + estudiantes.join("\n"));
+}
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="estudiantes">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+
+        <section id="cont16">
+        <h1> 15. Tabla de Multiplicar Personalizada</h1>
+        
+            <h2>Estructura condicional if y while</h2>
+            <p>El usuario ingresa un número y el sistema imprime su tabla de multiplicar del 1 al 20.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Numero a mulitplicar y ver su tabla</li></p>
+
+                <h3>Proceso:</h3>
+                <p>Se creó una variable para el número a multiplicar y un ciclo do while que solicita al usuario el número, validando que no ingrese letras. Si el dato no es válido, se muestra un mensaje y se repite la solicitud. Luego, con un for de 1 a 20, se calcula y muestra la tabla de multiplicar del número ingresado.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Resultado de la operacion</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function tabla(){
+    alert("ESTE ALGORITMO PERMITE VER LA TABLA DE MULTIPLICAR DE UN NUMERO ELEGIDO POR EL USUARIO DEL 1 AL 20")
+    let n = 0   // Variable para guardar el número ingresado por el usuario
+    let resultado = 0       // Variable para guardar el resultado de la multiplicación
+
+    n = parseInt(prompt("ingrese el numero del 1 al 20"))   // Solicita un número al usuario y lo convierte a entero
+
+    if(n<=20){  // Verifica que el número sea igual o menor a 20
+        for(let i=1;i<=10;i++){     // Bucle que va del 1 al 10 para generar la tabla de multiplicar
+            resultado = n*i     // Se calcula el resultado de multiplicar n por el valor actual de i
+            alert("el resultado es" + resultado)        // Muestra el resultado al usuario
+        }
+    }
+    else{
+        alert("numero no valido")       // Si el número es mayor a 20, muestra un mensaje de error
+    }
+}            
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="tabla">Click Aquí</button>
+
+            <hr>
+            
+        </section>    
+        
+        <section id="cont17">
+        <h1> 16. Suma de los Primeros N Números Naturales</h1>
+        
+            <h2>Bucle for</h2>
+            <p>El sistema pide al usuario un número N y calcula la suma de los números del 1 al N.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Cantidad de numeros a sumar</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El sistema pide al usuario una cantidad N, inicializa un resultado en 0 y usa un for para sumar los números del 1 al N. Finalmente muestra el total de la suma.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Suma de n numeros</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function Naturales() {
+    alert("ESTE ALGORITMO SUMA LOS NUMEROS DE UN NUMERO DADO")
+    let N = 0;  // Variable para guardar el número ingresado por el usuario
+    let suma = 0;       // Variable para acumular la suma de los números naturales
+
+    // Solicita al usuario un número N y lo convierte a número entero
+    N = parseInt(prompt("Ingrese un número N para sumar los primeros N números naturales:"));
+
+    // Valida que el número ingresado sea mayor que 0
+    if (N > 0) {
+        // Bucle que va desde 1 hasta N, sumando cada número a la variable 'suma'
+        for (let i = 1; i <= N; i++) {
+            suma += i;
+        }
+        // Muestra el resultado al usuario
+        alert("La suma de los primeros " + N + " números naturales es: " + suma);
+    } else {
+        // Si el número ingresado no es mayor que 0, muestra mensaje de advertencia
+        alert("Debe ingresar un número mayor que 0.");
+    }
+            
+                </code>
+            </pre>
+        
+            
+
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="Naturales">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont18">
+        <h1> 17. Contador de Caracteres en Palabras</h1>
+        
+            <h2>condicional if, bucle for y while</h2>
+            <p>El usuario indica cuántas palabras ingresará. Por cada una, el sistema muestra cuántos caracteres tiene.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Numero de palabras a ingresar</li></p>
+                <p><li>Cada palabra</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El sistema pide al usuario cuántas palabras quiere ingresar. Luego, en un for, solicita cada palabra y valida que no sea un número. Si es válida, guarda la palabra, calcula su cantidad de caracteres con palabra.length y muestra el resultado. Esto se repite hasta completar todas las palabras.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Palabra ingresada y su cantidad de caracteres</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function caracteres() {
+    alert("ESTE ALGORITMO SUMA LOS CARACTERES DE LAS PALABRAS DADAS POR EL USUARIO")
+    let cantidad = 0;   // Variable para guardar cuántas palabras ingresará el usuario
+    let palabra = "";   // Variable para almacenar cada palabra ingresada
+    let caracteres = 0; // Variable para contar los caracteres de cada palabra
+
+    // Solicita al usuario cuántas palabras quiere ingresar y convierte la entrada a número entero
+    cantidad = parseInt(prompt("¿Cuántas palabras deseas ingresar?"));
+
+    // Verifica que la cantidad ingresada sea mayor que 0
+    if (cantidad > 0) {
+        // Bucle que se repite 'cantidad' de veces para pedir cada palabra
+        for (let i = 1; i <= cantidad; i++) {
+            // Solicita una palabra al usuario
+            palabra = prompt("Ingrese la palabra #" + i);
+            // Obtiene la longitud de la palabra (número de caracteres)
+            caracteres = palabra.length;
+            // Muestra el resultado: cuántos caracteres tiene la palabra ingresada
+            alert("La palabra '" + palabra + "' tiene " + caracteres + " caracteres.");
+        }
+    } else {
+        // Si el número ingresado es 0 o negativo, muestra un mensaje de advertencia
+        alert("Debe ingresar una cantidad mayor que 0.");
+    }
+}          
+                </code>
+            </pre>
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="caracteres">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont19">
+        <h1> 18. Generador de Secuencia de Números Pares</h1>
+        
+            <h2>Bucle for</h2>
+            <p>El sistema genera y muestra los primeros N números pares (empezando desde 2).</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Cantidad de numeros pares</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El sistema pide al usuario cuántos números pares quiere ver. Con un for, calcula cada par multiplicando i * 2, los guarda en un arreglo con push, y al final muestra la cantidad solicitada junto con la lista de pares separados por guiones (join(" - ")).</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Numeros pares</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function secuencia(){
+    alert("ESTE ALGORITMO MUESTRA LA CANTIDAD DE NUMEROS PARES QUE UN USUARIO DESEA VER")
+
+    // Solicita al usuario cuántos números pares quiere ver y convierte la entrada a entero
+    let numero = parseInt(prompt("ingrese la cantidad de numeros pares que desea ver"))
+
+    // Bucle que se repite desde 1 hasta el número ingresado por el usuario
+    for(i=1; i<=numero;i++){
+
+        // Calcula el número par correspondiente multiplicando 'i' por 2
+        let resultado = i*2
+
+        // Muestra el número par en una alerta
+        alert("los numeros son" + resultado)
+    }
+}            
+                </code>
+            </pre>
+        
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="secuencia">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont20">
+        <h1> 19. Registro de notas y cálculo del promedio general</h1>
+        
+            <h2>condicional if, bucle do while, for, arreglos</h2>
+            <p>El sistema solicita ingresar el nombre de un estudiante y luego permite registrar las notas de 5 materias. Al finalizar, muestra cada materia con su respectiva nota y calcula el promedio general. Si alguna nota es inferior a 3.0, el estudiante queda en riesgo académico</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Nombre del estudiante</li></p>
+                <p><li>Nombre de la materia</li></p>
+                <p><li>Calificacion de la materia</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El sistema pide el nombre del estudiante y luego, en un ciclo de 5 repeticiones, solicita el nombre de cada materia y su nota (validando que esté entre 1.0 y 5.0). Si la nota es menor a 3.0, avisa que el estudiante está en riesgo académico. Las materias y notas se guardan en dos arreglos. Al final, se muestran todas las notas, se calcula el promedio y se indica si el estudiante aprobó o reprobó.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Nombre del estudinate, promedio, aprobo o no aprobo</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function registronotas (){
+    alert("El sistema solicita ingresar el nombre de un estudiante y luego permite registrar las notas de 5 materias. Al finalizar, muestra cada materia con su respectiva nota y calcula el promedio general. Si alguna nota es inferior a 3.0, el estudiante queda en riesgo académico")
+
+    // Solicita al usuario el nombre del estudiante
+    let estudiante = prompt("ingrese el nombre del estudiante")
+
+    // Arreglos para guardar los nombres de las materias y las notas correspondientes
+    let materias = []
+    let notas = []
+
+    // Variables para acumular la suma de las notas y calcular el promedio
+    let suma = 0
+    let promedio = 0
+
+    // Bucle que se repite 5 veces para registrar las materias y sus notas
+    for(i=0;i<5;i++){
+        // Solicita el nombre de la materia
+        let materia = prompt("ingrese la materia")
+
+        // Solicita la nota de esa materia y la convierte a número decimal
+        let nota = parseFloat(prompt("ingrese la nota o promedio " + materia))
+
+        // Verifica si la nota es inferior a 3.0 y muestra alerta correspondiente
+        if (nota<3.0){
+            alert("El estudiantes esta en riesgo academico")
+        }
+        else{
+            alert("buen promedio academico")
+        }
+
+        // Guarda la nota y la materia en los respectivos arreglos
+        notas.push(nota)
+        materias.push(materia)
+    }
+
+    // Bucle para mostrar las materias y sus notas, y calcular la suma total
+    for (let i = 0; i < materias.length; i++) {
+        
+        alert("El promedio de " + estudiante + " en la materia " + materias[i] + " es: " + notas[i])
+
+        suma =suma + notas[i]
+
+    }
+    // Calcula el promedio general
+    promedio = suma / notas.length
+
+    // Muestra el promedio general del estudiante
+    alert("el promedio general del estudiante" + estudiante + " es " + promedio)
+}            
+                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="registronotas">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+        
+        <section id="cont21">
+        <h1> 20. Encuesta de satisfacción con resultados</h1>
+        
+            <h2>condicional if else if bucle do while, for, arreglos</h2>
+            <p>ESTE ALGORTIMO REGISTRA LA SATISFACCION DE LOS USUARIOS CON RESPECTO A UNA ENCUESTA, LUEGO MUESTRA LAS RESPUESTAS DE LA SATISFACCION Y UN PROMEDIO GENERAL</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Nivel de satisfaccion</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema solicita a 10 usuarios su nivel de satisfacción (del 1 al 5), valida que la respuesta esté en el rango y la guarda en un arreglo, además de incrementar un contador correspondiente. Luego suma todas las respuestas, calcula el promedio y muestra un mensaje según el resultado: si es mayor a 4 indica que están satisfechos, si está entre 3 y 4 que están medianamente satisfechos y si es menor a 3 que no están satisfechos, mostrando siempre el promedio con un decimal usando toFixed(1).</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Promedio de satisfaccion</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function encuesta(){
+    alert("ESTE ALGORTIMO REGISTRA LA SATISFACCION DE LOS USUARIOS CON RESPECTO A UNA ENCUESTA, LUEGO MUESTRA LAS RESPUESTAS DE LA SATISFACCION Y UN PROMEDIO GENERAL")
+    let respuesta = []
+    let satisfaccion = 0
+    let suma = 0
+    let promedio = 0
+    let n1 = 0
+    let n2 = 0
+    let n3 = 0
+    let n4 = 0
+    let n5 = 0
+
+    for (let i = 1; i<11; i++){
+        satisfaccion = parseInt(prompt("indique cual fue su satisfaccion de 1 a 5" + "usuario numero" + i))
+
+        // Contador para cada nivel de satisfacción
+        switch(satisfaccion){
+            case 1:
+                n1++
+                break;
+            case 2:
+                n2++
+                break;  
+            case 3:
+                n3++
+                break;
+            case 4:
+                n4++
+                break;
+            case 5:
+                n5++
+                break;
+            default:
+                alert("escala no valida")
+        }
+        respuesta.push(satisfaccion)    // Guarda la respuesta válid
+    }
+
+    // Muestra el conteo de cada nivel de satisfacción
+    alert("la cantidad de respuestas con satisfaccion 1 es " + n1)
+    alert("la cantidad de respuestas con satisfaccion 2 es " + n2)
+    alert("la cantidad de respuestas con satisfaccion 3 es " + n3)
+    alert("la cantidad de respuestas con satisfaccion 4 es " + n4)
+    alert("la cantidad de respuestas con satisfaccion 5 es " + n5)
+
+    // Calcula la suma de todas las respuestas para obtener el promedio
+    for (i=0;i<respuesta.length;i++){
+        suma+=respuesta[i]
+    }
+    promedio = suma/10  // Calcula el promedio general
+
+    // Informa si la mayoría de usuarios están satisfechos o no
+    if(promedio>=4){
+        alert("la mayoría se mostró satisfecha con un promedio de " + promedio )
+    }
+    else{
+        alert("la mayoria se mostro insatisfecha con un promedio de " + promedio)
+    }
+} 
+                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="encuesta">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont22">
+        <h1> 21. Análisis de temperaturas semanales</h1>
+        
+            <h2>condicional if, bucle for</h2>
+            <p>ESTE ALGORITMO DETERMINA LA TEMPERATURA MAXIMA Y MINIMO DE DIFERENTES DIAS</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Temperatura</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema tiene un arreglo con 7 temperaturas, calcula la suma de todas para obtener el promedio (con un decimal usando toFixed(1)), identifica la temperatura más alta y la más baja con Math.max y Math.min, y cuenta cuántos días superaron los 23 grados. Al final muestra el promedio, la temperatura máxima, la mínima y el número de días por encima de 23°</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Temperatura promedio, temperatura mas alta, temeperatura mas baja y cuantos dias superaron los 23°</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function temperatura(){
+    alert("ESTE ALGORITMO DETERMINA LA TEMPERATURA MAXIMA Y MINIMO DE DIFERENTES DIAS")
+    let temperatura=[22,24,21,23,25,26,22]
+    let maximo = Math.max(...temperatura)   // Calcula la temperatura máxima
+    let minimo = Math.min(...temperatura)   // Calcula la temperatura mínima
+    let dias = 0
+    let promedio = 0
+    let suma = 0
+
+    for (i=0;i<temperatura.length;i++){
+        suma+=temperatura[i]    // Suma todas las temperaturas
+
+        if(temperatura[i]>23){
+            dias++  // Cuenta los días con temperatura mayor a 23
+        }
+    }
+    promedio=suma/7 // Calcula el promedio de la semana
+
+    // Muestra los resultados al usuario
+    alert("el promedio de las temperaturas es " + promedio + "\n la temperatura maxima es " + maximo + "\n la temperatura minima es " + minimo + "\n la cantidad de dias que superaron los 23 grados fueron " + dias )
+            
+                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="temperatura">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont23">
+        <h1> 22. Filtrado de estudiantes aprobados</h1>
+        
+            <h2>condicional if,bucle for, arreglo</h2>
+            <p>El sistema filtra del arreglo solo las notas aprobadas (≥ 3.0), cuenta cuántos estudiantes aprobaron y cuántos no, y calcula el promedio de los aprobados; en el ejemplo las notas aprobadas son [4.5, 3.7, 4.2, 3.0, 5.0], aprobaron 5 estudiantes, reprobaron 3 y el promedio de los aprobados es 4.1.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Notas</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema recorre un arreglo de 8 calificaciones, guarda en otro arreglo las notas aprobadas (≥ 3.0), cuenta cuántos estudiantes aprobaron y reprobaron, y suma las notas aprobadas para luego calcular su promedio; al final muestra las notas aprobadas en líneas separadas, la cantidad de aprobados, la cantidad de reprobados y el promedio de las notas aprobadas.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Notas aprobadas, cantidad de notas aprobadas y no aporbadas, promedio de aprobados</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function aprobados(){
+    alert("ESTE ALGORITMO DETERMINA POR CALIFICACIONES LOS ESTUDIANTES APROBADOS Y NO APROBADOS")
+    let calificaciones = [4.5,2.9,3.7,1.8,4.2,3.0,2.5,5.0]
+    let notasAprobadas = 0
+    let aprobados = []  // Almacena las notas aprobadas
+    let noAprobados = 0
+    let promedio = 0
+    let suma = 0
+
+    for (i=0;i<calificaciones.length;i++){
+        if(calificaciones[i]>=3.0){
+            notasAprobadas++        // Cuenta las notas aprobadas
+            aprobados.push(calificaciones[i])       // Guarda la nota aprobada
+            suma+=calificaciones[i]     // Suma solo las notas aprobadas
+        }
+
+        else{
+            noAprobados++       // Cuenta las notas reprobadas
+        }
+    }
+
+    promedio=suma/notasAprobadas        // Calcula el promedio de las notas aprobadas
+
+    // Muestra el resultado al usuario
+    alert("las notas aprobadas fueron " + aprobados + "\n reprobaron " + noAprobados + "\n aprobaron " + notasAprobadas + "\n el promedio de las notas aprobadas es " + promedio)
+}                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="aprobados">Click Aquí</button>
+
+            <hr>
+            
+        </section>         
+
+        <section id="cont24">
+        <h1> 23. Registro de usuario y validación de acceso</h1>
+        
+            <h2>condicional if(), bucle while, objeto</h2>
+            <p>ESTE ALGORITMO PERMITE AL SUSUARIO REGISTRARSE Y POSTERIORMENTE INICIAR SESION CON LOS DATOS ANTERIORMENTE INGRESADOS</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Nombre</li></p>
+                <p><li>Correo</li></p>
+                <p><li>Contraseña</li></p>
+
+                <h3>Proceso:</h3>
+                <p>El sistema registra a un usuario en un objeto con nombre, correo y clave, luego permite hasta 3 intentos de inicio de sesión mediante un ciclo while; en cada intento se validan los datos ingresados contra los guardados, si coinciden se muestra “BIENVENIDO” y el programa termina, pero si son incorrectos se indica el error y se incrementa el contador, y si el usuario falla las 3 veces se muestra el mensaje “CUENTA BLOQUEADA POR INTENTOS FALLIDOS”.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Bienvenido o usuario bloqueado por intentos fallidos</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function usuario(){
+    alert("ESTE ALGORITMO PERMITE AL SUSUARIO REGISTRARSE Y POSTERIORMENTE INICIAR SESION CON LOS DATOS ANTERIORMENTE INGRESADOS")
+
+    // declara los objetos
+    let usuario = {
+        nombre:"",
+        correo:"",
+        contraseña:"" 
+    }
+
+    // para registrase
+
+    usuario.nombre = prompt("ingrese su nombre")
+    usuario.correo = prompt("ingrese su correo")
+    usuario.contrasena = prompt("ingrese su contraseña")
+
+    alert("SE HA REGISTRADO CORRECTAMENTE")
+
+    let intentos = 0
+    while(intentos<3){
+        intentos++
+
+        // Solicita datos para el inicio de sesión
+        nombre = prompt("ingrese su nombre")
+        correo = prompt ("ingrese su correo")
+        contrasena = prompt ("ingrese su contraseña")
+
+        // Verifica si los datos coinciden con los registrados
+        if( nombre === usuario.nombre && correo === usuario.correo && contrasena === usuario.contrasena){  
+            alert("bienvenido")
+            return; // Finaliza si el acceso es correcto
+        }
+        else{
+            alert("DATOS INVALIDOS")
+        }
+    }
+     // Si se exceden los intentos
+    alert("CUENTA BLOQUEDA")
+}                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="usuario">Click Aquí</button>
+
+            <hr>
+            
+        </section>
+        
+        <section id="cont25">
+        <h1> 24. Agenda de contactos</h1>
+        
+            <h2>condicional if esle if, bucle for, arreglo de objeto</h2>
+            <p>Crear un sistema donde el usuario puede registrar hasta 5 contactos, cada uno con nombre, número y correo. Luego, puede consultar un contacto por nombre y editar sus datos si lo desea.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Nombre</li></p>
+                <p><li>Numero</li></p>
+                <p><li>Correo</li></p>
+
+                <h3>Proceso:</h3>
+                <p>EEl sistema guarda los datos de 5 contactos en un arreglo mediante objetos con nombre, número y correo; luego pregunta si se desea buscar un contacto y, en caso afirmativo, recorre el arreglo para localizarlo por nombre. Si se encuentra, se muestra su información y se permite editar nombre, número o correo dentro de un ciclo while hasta que el usuario escriba “salir”, actualizando los cambios en cada edición; si no se encuentra, se muestra “Usuario no encontrado”. Si el usuario responde que no quiere buscar, el sistema finaliza mostrando “Salida exitosa”.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Nombre, numero de contacto y correo</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function contactos(){
+    let usuarios = []
+    let cantidadUsuarios = 5
+
+    // Registro de los usuarios
+    for(let i = 1; i <=5; i++){
+        let variableNombre = prompt("ingrese el nombre del usuario N" + i)
+        let variableEmail = prompt("ingrese el email del usuario N" + i)
+        let variableNumero = prompt("ingrese el numero del usuario N" + i)
+
+        // Se guarda cada usuario como un objeto
+    usuarios.push(
+        {
+            nombre : variableNombre,
+            email : variableEmail,
+            numero : variableNumero
+        }
+    )
+    }
+
+    // Búsqueda de un usuario por nombre
+    let nombreIngresado = prompt("ingrese el nombre que desea buscar")
+    
+    let usuarioEncontrado = null
+
+    // Recorre la lista para encontrar coincidencia
+    for(let i=0;i<usuarios.length;i++){
+        if (
+            usuarios[i].nombre === nombreIngresado
+        ){
+            usuarioEncontrado = usuarios[i]
+            break;
+        }
+    }
+
+    // Si se encontró el usuario, se muestra su información
+    if(usuarioEncontrado){
+        alert("BIENVENIDO " + usuarioEncontrado.nombre + "con el numero " + usuarioEncontrado.numero + "y correo " + usuarioEncontrado.email)
+        
+    }
+    else{
+        alert("DATOS DE ACCESO INVALIDOS")
+    }
+
+    // Opción para editar información del usuario
+    let editar = prompt("desea editar algun valor? si es asi, escriba cual: (nombre, email, numero) sino, escriba no")
+
+    if (editar === "no"){
+        alert("proceso terminado con exito")
+    }
+
+    // Edición de nombre
+    else if(editar==="nombre" ){
+        usuarioEncontrado.nombre=prompt("ingrese el nuevo nombre")
+        alert("BIENVENIDO " + usuarioEncontrado.nombre + " con el numero " + usuarioEncontrado.numero + " y correo " + usuarioEncontrado.email)
+    }
+
+    // Edición de email
+    else if(editar==="email" ){
+        usuarioEncontrado.email=prompt("ingrese el nuevo email")
+        alert("BIENVENIDO " + usuarioEncontrado.nombre + " con el numero " + usuarioEncontrado.numero + " y correo " + usuarioEncontrado.email)
+    }
+
+    // Edición de número
+    else if(editar==="numero" ){
+        usuarioEncontrado.numero=prompt("ingrese el nuevo numero")
+        alert(" BIENVENIDO " + usuarioEncontrado.nombre + " con el numero " + usuarioEncontrado.numero + " y correo " + usuarioEncontrado.email)
+    }
+}                
+        </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="contactos">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+        
+        <section id="cont26">
+        <h1> 25. Sistema de compras con carrito</h1>
+        
+            <h2>ondicional switch, bucle for, while, arreglo de objeto</h2>
+            <p>ESTE ALGORITMO IMPRIME EL TOTAL DE LOS PRODUCTOS COMPRADOS POR EL USUARIO</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Producto a comprar</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema maneja un arreglo de productos con nombre y precio, muestra la lista al inicio y permite al usuario realizar compras mediante un ciclo while que se repite hasta que escriba “total”. En cada iteración se pregunta qué producto desea comprar, y con un switch se valida la opción: si coincide con arroz, carne, pasta, huevos o azúcar, se pide la cantidad y se calcula el subtotal multiplicando precio por cantidad, acumulándolo en una variable específica para cada producto; si escribe algo distinto, se muestra que el producto no está disponible. Al finalizar, se suman todos los subtotales para obtener el total a pagar y se muestra en pantalla.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Total a pagar y resumen de productos</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function carrito(){
+    alert("ESTE ALGORITMO IMPRIME EL TOTAL DE LOS PRODUCTOS COMPRADOS POR EL USUARIO")
+
+    // Lista de productos disponibles con sus precios
+    let carrito = [
+    {
+        nombre : "libra arroz",
+        precio : 2000
+    },
+    {
+        nombre : "libra de azucar",
+        precio : 2500
+    },
+    {
+        nombre : "cuveta de huevos",
+        precio : 12000
+    },
+    {
+        nombre : "libra de harina",
+        precio : 3000
+    }
+]
+    let compras = ""
+    let cantidad = 0
+    let totalArroz = 0
+    let totalHarina = 0
+    let totalAzucar = 0
+    let totalHuevos = 0
+
+    let total = 0
+
+    // Bucle para permitir múltiples compras hasta que el usuario escriba "total"
+    while(compras!=="total"){
+
+        compras = prompt("que productos desea comprar \n libra de Harina \n cuveta de huevos  \n libra de arroz  \n libra de azucar \n si desea ver el total, escriba (total)")
+
+        switch(compras){
+
+            case "libra de arroz":
+                cantidad=parseInt(prompt("que cantidad de libras de arroz desea comprar"))
+
+                for(i=0; i<carrito.length;i++){
+                    totalArroz=carrito[0].precio*cantidad   // Calcula total arroz
+                }
+                break;
+
+            case "libra de harina":
+                cantidad=parseInt(prompt("que cantidad de libras de harina desea comprar"))
+
+                for(i=0; i<carrito.length;i++){
+                    totalHarina=carrito[0].precio*cantidad  // Calcula total harina
+                }
+                break;
+
+            case "cuveta de huevos":
+                cantidad=parseInt(prompt("que cantidad de cuvetas de huevos desea comprar"))
+
+                for(i=0; i<carrito.length;i++){
+                    totalHuevos=carrito[2].precio*cantidad  // Calcula total huevos
+                }  
+                break;              
+
+            case "libra de azucar":
+                cantidad=parseInt(prompt("que cantidad de libras de azucar desea comprar"))
+
+                for(i=0; i<carrito.length;i++){
+                    totalAzucar=carrito[1].precio*cantidad  // Calcula total azúcar
+                }  
+                break;         
+        }
+    }
+    // Suma de todos los productos comprados
+    total=totalArroz+totalAzucar+totalHarina+totalHuevos
+    alert(total)
+}                
+        </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="carrito">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+
+        <section id="cont27">
+        <h1> 26. Catálogo de películas</h1>
+        
+            <h2>condicional if, bucle for, arreglo de objeto</h2>
+            <p>Algoritmo que permite buscar peliculas por genero y ver estrenos del 2000 en adelante</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Genero de peliculas</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema tiene un arreglo de películas con título, género y año, y otro arreglo vacío para guardar las que coincidan con el género elegido por el usuario (“ciencia ficción”, “romance” o “animación”). Tras recorrer las películas y filtrar por género, se almacenan en el nuevo arreglo y luego se recorren para mostrar un mensaje: si la película es posterior al 2000 se muestran sus datos completos, y si es del 2000 o anterior se indica que es una película vieja.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Pelicula encontrada</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function peliculas(){
+
+    alert("Algoritmo que permite buscar peliculas por genero y ver estrenos del 2000 en adelante")
+
+    // Base de datos: arreglo de películas
+    const peliculas = [
+        { titulo: "Inception", genero: "ciencia ficcion", año: 2010 },
+        { titulo: "Titanic", genero: "romance", año: 1997 },
+        { titulo: "Interstellar", genero: "ciencia ficcion", año: 2014 },
+        { titulo: "Coco", genero: "animacion", año: 2017 }
+        ];  
+
+    alert("se tienen los siguientes generos \nciencia ficcion \nromance \nanimacion")
+
+    // Solicitar género al usuario
+    let generoPelicula = prompt("¿Que genero le gustaria ver?")
+
+     // Variable donde se almacenarán las coincidencias encontradas por género
+    let generoEncontrado = ""
+
+
+      // Recorrer todas las películas y buscar coincidencias por género
+    for(i=0;i<peliculas.length;i++){
+        if(peliculas[i].genero === generoPelicula){
+             // Si el género coincide, se agrega la película al mensaje final
+            generoEncontrado += peliculas[i].titulo + "-" + peliculas[i].año + "\n"
+        }
+    }
+
+    // Verificar si se encontró alguna película del género solicitado
+    if (generoEncontrado !== ""){
+        alert("Catálogo de películas del género " + generoPelicula + ":\n" + generoEncontrado)
+    } else {
+        alert("No se encontraron películas del género " + generoPelicula)
+    }
+
+
+     // Variable para almacenar las películas estrenadas después del año 2000
+    let mensajeRecientes = ""
+
+    // Recorrer todas las películas y filtrar las que se estrenaron después del 2000
+    for (let i = 0; i < peliculas.length; i++){
+        if (peliculas[i].año > 2000){
+
+            // Agregar cada película reciente al mensaje
+            mensajeRecientes += peliculas[i].titulo + "-" +peliculas[i].año + " \n"
+        }
+    }
+
+    alert("Películas estrenadas después del año 2000: \n" + mensajeRecientes)
+}                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="peliculas">Click Aquí</button>
+
+            <hr>
+            
+        </section>         
+
+        <section id="cont28">
+        <h1> 27. Registro de vehículos y búsqueda por placa</h1>
+        
+            <h2>condicional if, bucle for, arreglo de objeto</h2>
+            <p>Algortimo que debe permitir al usuario ingresar una placa, buscar el vehículo correspondiente y mostrar sus datos. Si no existe, debe mostrar un mensaje de error.</p>
+        
+            <hr>
+        
+            <h2>Análisis:</h2>
+            <p>A continuación se describe el análisis del algoritmo</p>
+            <div class="sub-items">
+                <h3>Datos de entrada:</h3>
+                <p><li>Ingresar placa del vehiculo</li></p>
+
+
+                <h3>Proceso:</h3>
+                <p>El sistema inicia mostrando un mensaje que explica su función y luego guarda en un arreglo los datos de varios vehículos, cada uno con placa, marca y modelo. Después solicita al usuario que ingrese una placa y recorre el arreglo con un ciclo for para buscar una coincidencia. Si encuentra el vehículo, muestra su marca y modelo en un mensaje; en caso contrario, muestra una alerta indicando “PLACA NO ENCONTRADA”.</p>
+                
+                <h3>Datos o mensajes de salida:</h3>
+                <p>Vehiculo encontrado</p>
+                
+            </div>
+        
+            <hr>
+
+            <h2>Función relizada: </h2>
+
+            <pre>
+            <code>
+function placas(){
+    alert("Algortimo que debe permitir al usuario ingresar una placa, buscar el vehículo correspondiente y mostrar sus datos. Si no existe, debe mostrar un mensaje de error.")
+
+    // Base de datos: arreglo de películas
+    const vehiculos = [
+        { placa: "ABC123", marca: "Toyota", modelo: 2020 },
+        { placa: "XYZ789", marca: "Chevrolet", modelo: 2018 },
+        { placa: "LMN456", marca: "Ford", modelo: 2022 }
+    ];
+
+    // Solicitar el la placa
+    let buscarPlaca =  prompt("Ingrese el numero de la placa")
+
+    // variable donde se almacenaran las coincidencias encontradas
+    let placaEncontrada = ""
+
+    for(i=0;i<vehiculos.length;i++){
+        if(vehiculos[i].placa === buscarPlaca){
+            placaEncontrada = vehiculos[i].marca + "-" + vehiculos[i].modelo
+            alert(placaEncontrada)
+            break;
+        }
+        else{
+            alert("PLACA NO ENCONTRADA")
+            break;
+        }
+    }
+}                </code>
+            </pre>
+    
+            <h2>Ejecución del algoritmo:</h2>
+            <button id="placas">Click Aquí</button>
+
+            <hr>
+            
+        </section> 
+                 
+        <div class="botones">
+            <button id="prev">Anterior</button>
+            <button id="next">Siguiente</button>
+        </div>
+        <div class="cont-menu">
+            <button class="btn-menu" id="btn-active"  ><i class="fa-solid fa-ellipsis-vertical"></i></button>
+            <ul id="ul-btns" class="">
+                <li><h3>Menú</h3></li>
+                <li><button id="cap1">Portada</button></li>
+                <li><button id="cap2">Algoritmo 1: Sistema de Calificaciones Detallado</button></li>
+                <li><button id="cap3">Algoritmo 2: Clasificación de Etapas de la Vida con Contexto Educativo</button></li>
+                <li><button id="cap4">Algoritmo 3: Conversor Flexible de Tiempo (Días y Meses)</button></li>
+                <li><button id="cap5">Algoritmo 4: Menú Interactivo de Operaciones Matemáticas</button></li>
+                <li><button id="cap6">Algoritmo 5: Cálculo de Tarifa de Servicio Público con Contexto Residencial</button></li>
+                <li><button id="cap7">Algoritmo 6: Clasificación del Índice de Masa Corporal (IMC) y Recomendaciones de Salud</button></li>
+                <li><button id="cap8">Algoritmo 7: Calculadora de Sueldo con Bonificaciones por Hijos en una Empresa</button></li>
+                <li><button id="cap9">Algoritmo 8: Clasificación por Tipo de Sangre y Compatibilidad de Donación en un Banco de Sangre</button></li>
+                <li><button id="cap10">Algoritmo 9: Calculadora de Notas con Nivel de Desempeño Detallado en un Curso</button></li>
+                <li><button id="cap11">Algoritmo 10: Descuento por Tipo de Cliente en una Tienda con Detalles de la Compra</button></li>
+                <li><button id="cap12">Algoritmo 11: Contador de Números Positivos y Negativos</button></li>
+                <li><button id="cap13">Algoritmo 12: Validador de Contraseña con Intentos Limitados</button></li>
+                <li><button id="cap14">Algoritmo 13: Acumulador de Compras hasta Monto Límite</button></li>
+                <li><button id="cap15">Algoritmo 14: Ingreso de Estudiantes hasta Cupo Máximo</button></li>
+                <li><button id="cap16">Algoritmo 15: Tabla de Multiplicar Personalizada</button></li>
+                <li><button id="cap17">Algoritmo 16: Suma de los Primeros N Números Naturales</button></li>
+                <li><button id="cap18">Algoritmo 17: Contador de Caracteres en Palabras</button></li>
+                <li><button id="cap19">Algoritmo 18: Generador de Secuencia de Números Pares</button></li>
+                <li><button id="cap20">Algoritmo 19: Registro de notas y cálculo del promedio general</button></li>
+                <li><button id="cap21">Algoritmo 20: Encuesta de satisfacción con resultados</button></li>
+                <li><button id="cap22">Algoritmo 21: Análisis de temperaturas semanales</button></li>
+                <li><button id="cap23">Algoritmo 22: Filtrado de estudiantes aprobados</button></li>
+                <li><button id="cap24">Algoritmo 23: Registro de usuario y validación de acceso</button></li>
+                <li><button id="cap25">Algoritmo 24: Agenda de contactos</button></li>
+                <li><button id="cap26">Algoritmo 25: Sistema de compras con carrito</button></li>
+                <li><button id="cap27">Algoritmo 26: Catálogo de películas</button></li>
+                <li><button id="cap28">Algoritmo 27: Registro de vehículos y búsqueda por placa</button></li>
+
+            </ul>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Puedes encontrarme en:</p>
+        <ul class="social-links">
+            <li><a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a></li>
+            
+            <li><a href="mailto:tucorrero@gmail.com"><i class="fas fa-envelope"></i> Correo Electrónico</a></li>
+        </ul>
+        <p class="copyright">&copy; 2025 Manuel Julian Calderon Tinjaca - Web Developer</p>
+    </footer>
+
+
+
+
+    <script src="js/scripts.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
